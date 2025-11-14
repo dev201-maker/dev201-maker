@@ -1,16 +1,22 @@
-## Hi there 👋
+# 👋 Hi, we are Ayoub and Reda!
 
-<!--
-**dev201-maker/dev201-maker** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+💻 Full-Stack Developer | ⚡ PHP • React • MySQL  
 
-Here are some ideas to get you started:
+<img src="https://raw.githubusercontent.com/rajpratyush/rajpratyush/master/me.gif" width="400px" align="right" alt="Coding animation" />
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+## 🚀 About Me
+- 🌱 Currently improving my skills in **Full-Stack Development**
+- 🛠 Building **web apps** with **PHP, MySQL, and React**
+- 🎯 Goal: Contribute to open-source & collaborate on impactful projects
+- 🎮 Fun fact: I love exploring the lore behind **Soulsborne games**
+
+---
+
+## 🧰 Tech Stack
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=html,css,js,php,mysql,react,nodejs,git,github,vscode,boostrap" />
+</p>
+
+---
